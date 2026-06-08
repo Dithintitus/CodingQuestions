@@ -19,6 +19,11 @@ Python practice files demonstrating small algorithms and language features.
 - [pos.py](pos.py) — RPN/postfix expression evaluator with a stack (+, *, -, /)
 - [prpos.py](prpos.py) — infix→postfix and infix→prefix converter with operator precedence
 - [rec.py](rec.py) — recursion demo printing on entry and unwind
+- [sld.py](sld.py) — sliding-window maximum sum over a fixed-size subarray
+- [sld1.py](sld1.py) — sliding-window maximum sum with the best subarray slice
+- [sld2.py](sld2.py) — brute-force subarray-length attempt for a sum-bounded window
+- [sld3.py](sld3.py) — two-pointer sliding-window maximum subarray length under a sum limit
+- [sld4.py](sld4.py) — longest substring with non-repeating characters using a hash map
 - [str.py](str.py) — extracts digits from a string into a list
 - [str1.py](str1.py) — character category counter using `ord()` ASCII ranges
 - [str2.py](str2.py) — single character to alphabet position (a→1, b→2, …)
